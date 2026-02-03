@@ -1,0 +1,53 @@
+/* Zalo Mini App Container */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+.app-content {
+  padding-bottom: 60px;
+  /* Space for bottom navigation */
+  min-height: 100vh;
+}
+
+/* Bottom Navigation Styling */
+.zaui-bottom-navigation {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.zaui-bottom-navigation-item {
+  color: var(--color-text-secondary);
+  transition: all 0.3s ease;
+}
+
+.zaui-bottom-navigation-item--active {
+  color: var(--zalo-primary);
+}
+
+.zaui-bottom-navigation-item--active .zaui-icon {
+  transform: scale(1.1);
+}
+
+/* Page Transitions */
+.page-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.3s ease;
+}
+
+.page-exit {
+  opacity: 1;
+}
+
+.page-exit-active {
+  opacity: 0;
+  transition: all 0.3s ease;
+}

@@ -1,0 +1,57 @@
+{
+    "app": {
+        "appId": "2796374800676212356",
+        "appName": "My Zalo Mini App",
+        "version": "1.0.0",
+        "description": "Zalo Mini App - Trải nghiệm dịch vụ tiện lợi"
+    },
+    "template": {
+        "pages": [
+            "pages/index",
+            "pages/profile",
+            "pages/settings"
+        ],
+        "window": {
+            "navigationBarTitleText": "My Zalo Mini App",
+            "navigationBarBackgroundColor": "#0068FF",
+            "navigationBarTextStyle": "white",
+            "backgroundColor": "#F5F7FA",
+            "statusBarColor": "#0068FF"
+        },
+        "tabBar": {
+            "backgroundColor": "#FFFFFF",
+            "borderStyle": "black",
+            "selectedColor": "#0068FF",
+            "color": "#666666",
+            "list": [
+                {
+                    "pagePath": "pages/index",
+                    "text": "Trang chủ",
+                    "iconPath": "static/icons/home.png",
+                    "selectedIconPath": "static/icons/home-active.png"
+                },
+                {
+                    "pagePath": "pages/profile",
+                    "text": "Cá nhân",
+                    "iconPath": "static/icons/profile.png",
+                    "selectedIconPath": "static/icons/profile-active.png"
+                },
+                {
+                    "pagePath": "pages/settings",
+                    "text": "Cài đặt",
+                    "iconPath": "static/icons/settings.png",
+                    "selectedIconPath": "static/icons/settings-active.png"
+                }
+            ]
+        }
+    },
+    "permissions": [
+        "getUserInfo",
+        "getPhoneNumber",
+        "getLocation",
+        "camera",
+        "album"
+    ],
+    "plugins": {},
+    "subPackages": []
+}

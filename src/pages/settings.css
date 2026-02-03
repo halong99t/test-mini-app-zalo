@@ -1,0 +1,95 @@
+.settings-page {
+    background: var(--color-background);
+    min-height: 100vh;
+    padding-bottom: var(--spacing-2xl);
+}
+
+/* Header */
+.settings-header {
+    background: linear-gradient(135deg, var(--zalo-primary) 0%, var(--zalo-primary-dark) 100%);
+    padding: var(--spacing-2xl) var(--spacing-md);
+    color: white;
+    text-align: center;
+}
+
+.page-title {
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-xs);
+}
+
+.page-subtitle {
+    font-size: var(--font-size-base);
+    opacity: 0.9;
+}
+
+/* Settings Groups */
+.settings-group {
+    padding: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+.group-title {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: var(--spacing-md);
+    padding: 0 var(--spacing-sm);
+}
+
+.settings-group .zaui-list {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.settings-group .zaui-list-item {
+    padding: var(--spacing-md);
+    transition: background 0.2s ease;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.settings-group .zaui-list-item:last-child {
+    border-bottom: none;
+}
+
+.settings-group .zaui-list-item:active {
+    background: var(--color-background);
+}
+
+/* Version Info */
+.version-info {
+    text-align: center;
+    padding: var(--spacing-2xl) var(--spacing-md);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.version-info p {
+    margin-bottom: var(--spacing-xs);
+}
+
+.copyright {
+    opacity: 0.7;
+}
+
+/* Switch Styling */
+.zaui-switch {
+    transition: all 0.3s ease;
+}
+
+.zaui-switch:checked {
+    background-color: var(--zalo-primary);
+}
+
+/* List Item Icons */
+.zaui-list-item .zaui-icon {
+    color: var(--zalo-primary);
+}
+
+.zaui-list-item-suffix .zaui-icon {
+    color: var(--color-text-secondary);
+}
